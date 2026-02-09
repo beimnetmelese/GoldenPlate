@@ -1,0 +1,15 @@
+/* Styles for premium golden color and hover effects */
+.golden {
+    color: gold;
+    font-weight: bold;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    transition: transform 0.3s ease;
+    /* Add more beautiful design styles here */
+}
+
+<div className="gallery-item">
+    <p className="gallery-text">Your Text Here</p>
+</div>
